@@ -239,6 +239,35 @@ export const caseStudies: CaseStudy[] = [
     ],
   },
   {
+    slug: "nursitree",
+    company: "NursiTree",
+    industry: "Urban Greening & Green Infrastructure",
+    cardIndustry: "Green Infrastructure",
+    cardText: "A website, landing page and blog for a reusable tree bunker, plus a content bot that keeps publishing in NursiTree's own voice.",
+    headline: "A Premium Digital Home for the Future of Urban Trees",
+    challenge:
+      "Gerbrand van de Weerd is the contact person at NursiTree. Founded in 2024, NursiTree (a name that fuses Nursery, City and Tree) introduces a reusable tree bunker that lets trees thrive in dense urban environments while capturing rainwater and cooling city streets. A concept this new has to be understood and trusted in seconds by municipalities, urban planners and landscaping partners. NursiTree needed a digital platform that could explain the innovation clearly and present the company with the credibility its mission deserves.",
+    solutionIntro:
+      "Webmaister designed and developed a modern digital platform that makes an innovative, technical product easy to understand and inspires confidence. The work includes:",
+    solutionPoints: [
+      "Clear storytelling for an innovative product",
+      "A strong, sustainable brand identity",
+      "A website, a landing page and a blog",
+      "Mobile first design",
+      "Fast loading performance",
+      "SEO ready architecture",
+      "Scalable infrastructure for future growth",
+      "A content bot built on five approved blogs, which writes new blogs and turns them into LinkedIn posts in NursiTree's own voice",
+    ],
+    outcome:
+      "NursiTree now has a digital foundation that matches the ambition of its mission: greener, more climate resilient cities. The website, landing page and blog explain the tree bunker with clarity and present NursiTree as a credible partner for municipalities and urban planners. A content bot, built on five approved blogs, writes new blogs and turns them into LinkedIn posts in NursiTree's own voice, so the company can keep publishing without writing everything itself.",
+    quote: "Growth starts with credibility. Before you can scale, people need to trust you.",
+    website: { label: "nursitree.com", href: "https://www.nursitree.com" },
+    founders: [
+      { name: "Gerbrand van de Weerd", href: "https://www.linkedin.com/in/gerbrand-van-de-weerd/" },
+    ],
+  },
+  {
     slug: "queenly-events",
     company: "Queenly Events",
     industry: "Luxury Events & Wedding Planning",
