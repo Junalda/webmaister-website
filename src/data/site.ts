@@ -194,21 +194,19 @@ export const caseStudies: CaseStudy[] = [
     company: "Valtrax Energy",
     industry: "Physical Energy & Commercial Intermediation",
     cardIndustry: "Physical Energy",
-    cardText: "A website for findability in AI, a starter page as the shortest route to revenue, and a LinkedIn acquisition campaign.",
-    headline: "A Website Built for Findability in AI",
+    cardText: "Invisible online, and too many steps before a conversation. Now a site Google and AI can find, a short path to a first conversation, and a LinkedIn system that brings conversations in.",
+    headline: "Found on Google and AI. A short path to a conversation.",
     challenge:
-      "Valtrax Energy connects professional buyers and suppliers of physical energy products. Thom van Welie is the point of contact. The company needed a website that AI systems can find and understand, a short path from a first visit to a commercial enquiry, and a LinkedIn acquisition campaign around that offer.",
+      "If people cannot find you, and the path from interest to a conversation is too long, the work never starts. Thom van Welie needed Valtrax Energy to be found, and to turn that attention into a conversation fast.",
     solutionIntro:
-      "Webmaister designed and built the digital foundation around findability and a direct route to business. The work includes:",
+      "Webmaister built the assets that do that work now:",
     solutionPoints: [
-      "A website built for findability in AI",
-      "A starter page at /start as the shortest route to revenue",
-      "A LinkedIn acquisition campaign that restarts on 1 January 2027",
-      "Clear positioning for commercial intermediation",
-      "A direct path from interest to an enquiry",
+      "A website Google and AI can find",
+      "A starter page as the shortest route to a first conversation",
+      "A LinkedIn acquisition system that brings in conversations",
     ],
     outcome:
-      "Valtrax Energy now has a website built so AI systems can find and understand the company, and a starter page that gives buyers and suppliers the shortest route to revenue. The LinkedIn acquisition campaign is in place and restarts on 1 January 2027.",
+      "Valtrax Energy has a website Google and AI can find, a starter page as the shortest route to a first conversation, and a LinkedIn acquisition system that brings in conversations. It is in place, and it works for them. Want this too? Plan a conversation.",
     website: { label: "valtraxenergy.com", href: "https://valtraxenergy.com" },
     founders: [
       { name: "Thom van Welie", href: "https://www.linkedin.com/in/thom-van-welie-565310403" },
@@ -219,23 +217,46 @@ export const caseStudies: CaseStudy[] = [
     company: "InWardOUT",
     industry: "Coaching and Bodywork for Leaders",
     cardIndustry: "Coaching",
-    cardText: "A new website, a start page with a contact form and a free introductory conversation, and an acquisition system being set up.",
-    headline: "A New Website and a Direct Path to a First Conversation",
+    cardText: "Strong work, and no clear way to start the conversation. Now a website, a start page with a form and a free intro call, and an acquisition system.",
+    headline: "A clear path to a first conversation.",
     challenge:
-      "InWardOUT offers coaching and bodywork for leaders, with Jan Leyssens as the point of contact, and is based in Belgium. The practice needed a new website, a single page where someone can send a message or book a free introductory conversation, and an acquisition system around that presence.",
+      "Strong work still loses people when nobody can see how the conversation starts. Jan Leyssens needed InWardOUT to make that first step obvious.",
     solutionIntro:
-      "Webmaister designed and built the new presence, and is setting up the acquisition system around it. The work includes:",
+      "Webmaister built the path, and it is finished:",
     solutionPoints: [
-      "A new website, live since the week of 30 November 2026",
-      "An onepager at /start with a contact form",
+      "A new website",
+      "A onepager at /start with a contact form",
       "A free introductory conversation via Calendly",
-      "An acquisition system, now being set up",
+      "An acquisition system",
     ],
     outcome:
-      "The new InWardOUT website has been live since the week of 30 November 2026. Visitors can use the onepager at /start to send a message or book a free introductory conversation via Calendly. Webmaister is setting up the acquisition system around this.",
+      "InWardOUT has a new website, a onepager at /start with a contact form and a free introductory conversation via Calendly, and an acquisition system. The path to a conversation is short. Want this too? Plan a conversation.",
     website: { label: "inwardout.life", href: "https://www.inwardout.life" },
     founders: [
       { name: "Jan Leyssens", href: "https://www.linkedin.com/in/jan-leyssens-a467a54a" },
+    ],
+  },
+  {
+    slug: "nursitree",
+    company: "NursiTree",
+    industry: "Urban Greening & Green Infrastructure",
+    cardIndustry: "Green Infrastructure",
+    cardText: "An idea you have to explain does not sell itself, and writing everything yourself eats the week. Now the site explains it, and a content bot keeps publishing in their voice.",
+    headline: "The idea, explained. Publishing, handled.",
+    challenge:
+      "An idea you have to explain does not sell itself. And writing every blog and post yourself slows the company down. Gerbrand van de Weerd needed NursiTree to be clear fast, and to keep publishing without doing all the writing.",
+    solutionIntro:
+      "Webmaister built that, and it is working for them:",
+    solutionPoints: [
+      "A website, a landing page and a blog that explain the innovation",
+      "A content bot built on five approved blogs",
+      "New blogs, and LinkedIn posts in NursiTree's own voice",
+    ],
+    outcome:
+      "NursiTree has a website, a landing page and a blog that make the innovation clear, plus a content bot built on five approved blogs. It writes new blogs and turns them into LinkedIn posts in their own voice. Publishing continues, without them writing everything themselves. Want this too? Plan a conversation.",
+    website: { label: "nursitree.com", href: "https://www.nursitree.com" },
+    founders: [
+      { name: "Gerbrand van de Weerd", href: "https://www.linkedin.com/in/gerbrand-van-de-weerd/" },
     ],
   },
   {
@@ -243,23 +264,20 @@ export const caseStudies: CaseStudy[] = [
     company: "Queenly Events",
     industry: "Luxury Events & Wedding Planning",
     cardIndustry: "Luxury Events",
-    cardText: "Transforming a boutique event brand into a premium digital experience.",
-    headline: "Elevating a Boutique Brand into a Premium Experience",
+    cardText: "Beautiful work that does not feel that way online loses the client before the conversation starts.",
+    headline: "The work finally feels as premium as it is.",
     challenge:
-      "Queenly Events delivered beautiful events but their online presence did not fully communicate the premium quality of their work. Potential clients needed to immediately feel confidence, elegance and professionalism.",
+      "Beautiful work that does not feel premium online loses the client before the conversation starts. Esther Macnack needed Queenly Events to feel as considered online as the events themselves.",
     solutionIntro:
-      "Webmaister reimagined the digital experience around luxury, trust and emotion. The new platform focuses on:",
+      "Webmaister rebuilt the experience around luxury, trust and emotion:",
     solutionPoints: [
-      "Premium storytelling",
-      "Elegant visual presentation",
-      "Luxury positioning",
-      "Conversion-focused inquiries",
-      "Mobile optimization",
-      "Strong brand consistency",
+      "A premium story",
+      "An elegant presentation",
+      "A clear path to an inquiry",
+      "The same brand on every screen",
     ],
     outcome:
-      "Queenly Events now has a digital presence that reflects the quality and sophistication of the experiences they create. The website supports their goal of attracting higher-value clients and strengthening their market position.",
-    quote: "Luxury is not about saying you're premium. It's about making people feel it.",
+      "Queenly Events has a site that lets people feel the luxury, the trust and the emotion: a premium story, an elegant presentation and a clear path to an inquiry. The quality is visible before anyone gets in touch. Want this too? Plan a conversation.",
     website: { label: "queenlyevents.nl", href: "https://queenlyevents.nl" },
     founders: [
       { name: "Esther Macnack", href: "https://www.linkedin.com/in/esther-macnack-1a0332296/" },
@@ -270,26 +288,21 @@ export const caseStudies: CaseStudy[] = [
     company: "Capture the Moment Solutions",
     industry: "Visual Storytelling & Content Creation",
     cardIndustry: "Visual Storytelling",
-    cardText: "Turning a creative vision into a strategic visual storytelling platform.",
-    headline: "A Premium Digital Platform for Strategic Visual Storytelling",
+    cardText: "A portfolio shows the work. It does not tell people why they should choose you.",
+    headline: "A portfolio people understand, and can act on.",
     challenge:
-      "Founded by Gabriel, Capture the Moment Solutions had a strong creative vision and real talent for visual storytelling, but the offer lived mostly in a portfolio rather than in a structured online platform. The services spanned real estate photography and videography, personal branding and broader business content creation, so the website had to present multiple offers with clarity instead of overwhelming visitors. The real challenge was positioning: Capture the Moment Solutions needed to be seen as a premium storytelling partner that builds trust and long-term brand growth, not just another photographer or videographer for hire.",
+      "A portfolio shows what you made. It does not tell someone why they should choose you. Gabriel Snijders needed Capture the Moment Solutions to make the offer, the story and the work obvious.",
     solutionIntro:
-      "Webmaister turned Gabriel's creative vision into a clear, premium platform with structure, positioning and conversion logic. The website was designed and developed with:",
+      "Webmaister built a platform that does that:",
     solutionPoints: [
-      "Clear positioning for multiple services",
-      "A premium visual storytelling identity",
-      "Dedicated pages for real estate and content creation",
-      "Portfolio structure for photography and video work",
-      "Mobile-first design",
-      "SEO-ready architecture",
-      "Conversion-focused calls to action",
-      "Google Business Profile support",
-      "Scalable structure for future growth",
+      "Clear positioning across the services",
+      "Pages for real estate and for content",
+      "A portfolio for photography and video",
+      "A Google Business Profile",
+      "A clear path to an inquiry",
     ],
     outcome:
-      "Capture the Moment Solutions now has a professional digital foundation that clearly presents Gabriel's services, story, process and portfolio. Visitors immediately understand the value of his work, the platform gives them the confidence to reach out, and the structure supports lead generation for both real estate and content-creation clients, ready to scale as the business grows.",
-    quote: "Trust starts before the first conversation. A strong digital foundation makes your work easier to believe, understand and buy.",
+      "Capture the Moment Solutions has a platform that sets out the services, the story and the portfolio, with pages for real estate and content, a Google Business Profile and a path to an inquiry. Visitors understand the value immediately. Want this too? Plan a conversation.",
     website: { label: "capturethemomentsolutions.nl", href: "https://capturethemomentsolutions.nl" },
     founders: [
       { name: "Gabriel Snijders", href: "https://www.linkedin.com/in/gabriel-snijders-2956461bb/" },
@@ -300,23 +313,19 @@ export const caseStudies: CaseStudy[] = [
     company: "Hope & Love Foundation",
     industry: "Nonprofit & Children's Foundation",
     cardIndustry: "Nonprofit",
-    cardText: "Giving a children's foundation a digital home as warm and hopeful as its mission.",
-    headline: "A Digital Home Built on Hope and Trust",
+    cardText: "People do not give to a mission they cannot feel.",
+    headline: "A mission people can feel, and support.",
     challenge:
-      "Founded by Esther Macnack, Hope & Love Foundation exists to help children growing up in poverty, broken families and hard circumstances discover who they are, what they are worth, and that they belong. A mission this personal has to be felt in seconds, not just read. The foundation needed a digital home that could carry the warmth and hope of its work, explain its programs with clarity, and give donors, partners and families the confidence to get involved.",
+      "People do not give to a mission they cannot feel. Esther Macnack needed Hope & Love Foundation to make the work clear, warm and easy to support.",
     solutionIntro:
-      "Webmaister designed and developed a warm, trustworthy platform that turns a deeply human mission into a clear, moving experience. The website was built with:",
+      "Webmaister built a home for that mission:",
     solutionPoints: [
-      "A warm, emotive brand identity",
-      "Clear storytelling of the mission and programs",
-      "A donation-ready structure that invites giving",
-      "Mobile-first design",
-      "SEO-ready architecture",
-      "A scalable base for campaigns and mission trips",
+      "A warm identity",
+      "A clear telling of the mission and the programs",
+      "A structure that invites giving",
     ],
     outcome:
-      "Hope & Love Foundation now has a digital home that feels as warm and hopeful as its mission. The platform makes the impact easy to understand, presents its programs and values with clarity, and gives donors and partners the confidence to support the work, ready to grow with every new campaign and mission trip.",
-    quote: "People give to a mission they can feel. Clarity and warmth turn belief into support.",
+      "Hope & Love Foundation has a warm platform that makes the mission and the programs clear, with a structure that invites giving. Trust comes before the gift. Want this too? Plan a conversation.",
     website: { label: "hopelovefoundation.nl", href: "https://hopelovefoundation.nl" },
     founders: [
       { name: "Esther Macnack", href: "https://www.linkedin.com/in/esther-macnack-1a0332296/" },
