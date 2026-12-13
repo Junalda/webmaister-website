@@ -68,7 +68,6 @@ export const ctaSecondary = { label: "Explore Our Services", href: "/solutions/"
 // wording; the Testimonials component only renders entries with confirmed:true,
 // so no self-written or unconfirmed quote is ever shown (and no Review schema).
 export const testimonials = [
-  { name: "Tony Hoekstra & Gerbrand van de Weerd", role: "Oprichters", company: "NursiTree", caseSlug: "nursitree", quote: "[INVULLEN: echte, bevestigde quote van Tony Hoekstra of Gerbrand van de Weerd]", confirmed: false },
   { name: "Esther Macnack", role: "Oprichter", company: "Queenly Events", caseSlug: "queenly-events", quote: "[INVULLEN: echte, bevestigde quote van Esther Macnack]", confirmed: false },
   { name: "Gabriel Snijders", role: "Oprichter", company: "Capture the Moment Solutions", caseSlug: "capture-the-moment-solutions", quote: "[INVULLEN: echte, bevestigde quote van Gabriel Snijders]", confirmed: false },
   { name: "Esther Macnack", role: "Oprichter", company: "Hope & Love Foundation", caseSlug: "hope-love-foundation", quote: "[INVULLEN: echte, bevestigde quote van Esther Macnack]", confirmed: false },
@@ -191,31 +190,52 @@ type CaseStudy = {
 
 export const caseStudies: CaseStudy[] = [
   {
-    slug: "nursitree",
-    company: "NursiTree",
-    industry: "Urban Greening & Green Infrastructure",
-    cardIndustry: "Green Infrastructure",
-    cardText: "Giving an innovative urban-greening concept a premium digital home.",
-    headline: "A Premium Digital Home for the Future of Urban Trees",
+    slug: "valtrax-energy",
+    company: "Valtrax Energy",
+    industry: "Physical Energy & Commercial Intermediation",
+    cardIndustry: "Physical Energy",
+    cardText: "A website for findability in AI, a starter page as the shortest route to revenue, and a LinkedIn acquisition campaign.",
+    headline: "A Website Built for Findability in AI",
     challenge:
-      "Founded in 2024 by urban-tree specialists Tony Hoekstra and Gerbrand van de Weerd, NursiTree (a name that fuses Nursery, City and Tree) introduces a genuinely new idea: a reusable tree bunker that lets trees thrive in dense urban environments while capturing rainwater and cooling city streets. A concept this innovative has to be understood and trusted in seconds by municipalities, urban planners and landscaping partners. NursiTree needed a digital platform that could explain the innovation clearly and present the company with the credibility its mission deserves.",
+      "Valtrax Energy connects professional buyers and suppliers of physical energy products. Thom van Welie is the point of contact. The company needed a website that AI systems can find and understand, a short path from a first visit to a commercial enquiry, and a LinkedIn acquisition campaign around that offer.",
     solutionIntro:
-      "Webmaister designed and developed a modern digital platform that makes an innovative, technical product easy to understand and inspires confidence. The website was built with:",
+      "Webmaister designed and built the digital foundation around findability and a direct route to business. The work includes:",
     solutionPoints: [
-      "Clear storytelling for an innovative product",
-      "A strong, sustainable brand identity",
-      "Mobile-first design",
-      "Fast loading performance",
-      "SEO-ready architecture",
-      "Scalable infrastructure for future growth",
+      "A website built for findability in AI",
+      "A starter page at /start as the shortest route to revenue",
+      "A LinkedIn acquisition campaign that restarts on 1 January 2027",
+      "Clear positioning for commercial intermediation",
+      "A direct path from interest to an enquiry",
     ],
     outcome:
-      "NursiTree now has a digital foundation that matches the ambition of its mission: greener, more climate-resilient cities. The platform explains the tree bunker concept with clarity, communicates its benefits for water management and urban cooling, and positions NursiTree as a credible partner for municipalities and urban planners, ready to grow as the company scales.",
-    quote: "Growth starts with credibility. Before you can scale, people need to trust you.",
-    website: { label: "nursitree.com", href: "https://nursitree.com" },
+      "Valtrax Energy now has a website built so AI systems can find and understand the company, and a starter page that gives buyers and suppliers the shortest route to revenue. The LinkedIn acquisition campaign is in place and restarts on 1 January 2027.",
+    website: { label: "valtraxenergy.com", href: "https://valtraxenergy.com" },
     founders: [
-      { name: "Tony Hoekstra", href: "https://www.linkedin.com/in/tonyhoekstra/" },
-      { name: "Gerbrand van de Weerd", href: "https://www.linkedin.com/in/gerbrand-van-de-weerd/" },
+      { name: "Thom van Welie", href: "https://www.linkedin.com/in/thom-van-welie-565310403" },
+    ],
+  },
+  {
+    slug: "inwardout",
+    company: "InWardOUT",
+    industry: "Coaching and Bodywork for Leaders",
+    cardIndustry: "Coaching",
+    cardText: "A new website, a start page with a contact form and a free introductory conversation, and an acquisition system being set up.",
+    headline: "A New Website and a Direct Path to a First Conversation",
+    challenge:
+      "InWardOUT offers coaching and bodywork for leaders, with Jan Leyssens as the point of contact, and is based in Belgium. The practice needed a new website, a single page where someone can send a message or book a free introductory conversation, and an acquisition system around that presence.",
+    solutionIntro:
+      "Webmaister designed and built the new presence, and is setting up the acquisition system around it. The work includes:",
+    solutionPoints: [
+      "A new website, live since the week of 30 November 2026",
+      "An onepager at /start with a contact form",
+      "A free introductory conversation via Calendly",
+      "An acquisition system, now being set up",
+    ],
+    outcome:
+      "The new InWardOUT website has been live since the week of 30 November 2026. Visitors can use the onepager at /start to send a message or book a free introductory conversation via Calendly. Webmaister is setting up the acquisition system around this.",
+    website: { label: "inwardout.life", href: "https://www.inwardout.life" },
+    founders: [
+      { name: "Jan Leyssens", href: "https://www.linkedin.com/in/jan-leyssens-a467a54a" },
     ],
   },
   {
