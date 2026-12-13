@@ -35,7 +35,7 @@ De sites zijn maatwerk, snel en in code gebouwd. Automatisering (Brainy) gaat ov
 - [Start, pakketten en prijzen](https://www.webmaister.io/start/)
 - [Diensten](https://www.webmaister.io/diensten/)
 - [Over ons](https://www.webmaister.io/over-ons/)
-- [Cases](https://www.webmaister.io/cases/): Valtrax Energy, InWardOUT, Queenly Events, Capture the Moment Solutions, Hope & Love Foundation
+- [Cases](https://www.webmaister.io/cases/): Valtrax Energy, InWardOUT, NursiTree, Queenly Events, Capture the Moment Solutions, Hope & Love Foundation
 - [Gids](https://www.webmaister.io/gids/)
 - [Contact](https://www.webmaister.io/contact/)
 

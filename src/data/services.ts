@@ -64,8 +64,8 @@ export const services: ServicePage[] = [
         { name: "Growth Partnership", price: "prijs op aanvraag" },
       ],
     },
-    caseSlug: "valtrax-energy",
-    caseText: "Voor Valtrax Energy bouwden we een website voor vindbaarheid in AI, met een startpagina als kortste route naar omzet.",
+    caseSlug: "nursitree",
+    caseText: "Voor NursiTree bouwden we een premium digitaal platform dat een innovatief, technisch product in seconden begrijpelijk maakt en vertrouwen wekt bij gemeenten en partners.",
     faq: [
       { q: "Wat kost een website laten maken in Rotterdam?", a: "Een One-Pager kost €500 setup plus €150 per maand en staat binnen 7 dagen live. Growth Essentials kost €2.700 setup plus €300 per maand. Growth Partnership is op aanvraag." },
       { q: "Wat is het verschil tussen een one-pager en een volledige website?", a: "Een one-pager is één pagina met je verhaal, aanbod en contact, ideaal om snel professioneel online te zijn. Een volledige website heeft meerdere pagina's, sterkere positionering en een conversiegerichte structuur, geschikt voor serieuzere groei." },
@@ -305,8 +305,8 @@ export const services: ServicePage[] = [
         { name: "E-commerce terugkerend", price: "vanaf €350 / maand" },
       ],
     },
-    caseSlug: "queenly-events",
-    caseText: "Voor Queenly Events herontwierpen we de digitale ervaring. Een fundament als dit blijft met onderhoud veilig, snel en klaar om mee te groeien.",
+    caseSlug: "nursitree",
+    caseText: "Voor NursiTree bouwden we een schaalbaar platform. Met onderhoud blijft zo'n fundament veilig, snel en klaar om mee te groeien met het bedrijf.",
     faq: [
       { q: "Wat kost website-onderhoud in Rotterdam?", a: "Onderhoud zit in het maandbedrag: €150 per maand bij een One-Pager en €300 per maand bij Growth Essentials. Growth Partnership is op aanvraag." },
       { q: "Wat valt er onder onderhoud?", a: "Updates, beveiliging, back-ups, snelheidsbewaking en kleine inhoudelijke aanpassingen zoals teksten, foto's of een nieuwe dienst." },
