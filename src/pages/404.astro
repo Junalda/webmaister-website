@@ -1,0 +1,15 @@
+---
+import Base from "@/layouts/Base.astro";
+---
+<Base title="Pagina niet gevonden" description="Deze pagina bestaat niet (meer)." lang="nl">
+  <section class="notfound">
+    <p class="code">404</p>
+    <h1>Pagina niet gevonden</h1>
+    <p>Deze pagina bestaat niet of is verplaatst.</p>
+    <p><a class="btn" href="/">Terug naar de homepage</a> · <a href="/en/">English homepage</a></p>
+  </section>
+</Base>
+<style>
+  .notfound { max-width: 640px; margin: 0 auto; padding: 6rem 1.5rem; text-align: center; }
+  .code { font-size: 4rem; font-weight: 600; margin: 0; opacity: .6; }
+</style>
