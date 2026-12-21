@@ -1,6 +1,5 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
-import vercel from '@astrojs/vercel';
 
 const SITE = 'https://www.webmaister.io';
 
@@ -35,11 +34,6 @@ export default defineConfig({
   // Static by default; routes that opt out with `export const prerender = false`
   // (the contact API) are rendered on-demand as a serverless function.
   output: 'static',
-  adapter: vercel({
-    webAnalytics: {
-      enabled: true
-    }
-  }),
   integrations: [
     sitemap({
       // Attach hreflang alternates to bilingual pages so AI and search engines

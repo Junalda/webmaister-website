@@ -1,9 +1,8 @@
-import type { APIRoute } from "astro";
-import { site } from "@/data/site";
+// Cloudflare Pages Function port of src/pages/api/contact.ts
+import { site } from "../../src/data/site";
 
 // On-demand (server) route, never prerendered, so the Resend API key stays
 // server-side only.
-export const prerender = false;
 
 const json = (data: unknown, status = 200) =>
   new Response(JSON.stringify(data), {
@@ -16,7 +15,7 @@ const escapeHtml = (s: string) =>
     ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c] as string)
   );
 
-export const POST: APIRoute = async ({ request }) => {
+export const onRequestPost = async ({ request, env }: { request: Request; env: Record<string, string | undefined> }) => {
   // Accept both form posts and JSON.
   let data: Record<string, string> = {};
   const type = request.headers.get("content-type") ?? "";
@@ -47,14 +46,14 @@ export const POST: APIRoute = async ({ request }) => {
     return json({ ok: false, error: "Please fill in your name, a valid email and what we can help with." }, 422);
   }
 
-  const apiKey = import.meta.env.RESEND_API_KEY ?? process.env.RESEND_API_KEY;
+  const apiKey = env.RESEND_API_KEY;
   if (!apiKey) {
     console.error("RESEND_API_KEY is not set");
     return json({ ok: false, error: "The contact form is not configured yet. Please email us directly." }, 500);
   }
 
-  const from = import.meta.env.RESEND_FROM ?? process.env.RESEND_FROM ?? "Webmaister <onboarding@resend.dev>";
-  const to = import.meta.env.RESEND_TO ?? process.env.RESEND_TO ?? site.email;
+  const from = env.RESEND_FROM ?? "Webmaister <onboarding@resend.dev>";
+  const to = env.RESEND_TO ?? site.email;
 
   const rows: [string, string][] = [
     ["Name", name],
@@ -107,3 +106,5 @@ export const POST: APIRoute = async ({ request }) => {
 
   return json({ ok: true });
 };
+
+export const onRequest = () => new Response(JSON.stringify({ ok: false, error: "Method not allowed" }), { status: 405, headers: { "Content-Type": "application/json", Allow: "POST" } });

@@ -4,7 +4,6 @@ import { site } from "@/data/site";
 import Header from "@/components/Header.astro";
 import Footer from "@/components/Footer.astro";
 import Schema from "@/components/Schema.astro";
-import SpeedInsights from "@vercel/speed-insights/astro";
 
 interface Props {
   title: string;
@@ -29,8 +28,10 @@ const ogLocale = lang === "nl" ? "nl_NL" : "en_US";
 // Vercel sets VERCEL_ENV at build time: "production" for the production branch,
 // "preview" for any other (staging) branch. Show a badge on non-production so
 // staging is never mistaken for the live site.
+// Cloudflare Pages sets CF_PAGES=1 and CF_PAGES_BRANCH at build time; previews (any branch other than main) are noindex.
+const cfBranch = process.env.CF_PAGES ? (process.env.CF_PAGES_BRANCH ?? "") : undefined;
 const vercelEnv = process.env.VERCEL_ENV;
-const isPreview = !!vercelEnv && vercelEnv !== "production";
+const isPreview = cfBranch !== undefined ? cfBranch !== "main" : (!!vercelEnv && vercelEnv !== "production");
 ---
 <!doctype html>
 <html lang={lang}>
@@ -85,7 +86,6 @@ const isPreview = !!vercelEnv && vercelEnv !== "production";
       <slot />
     </main>
     <Footer lang={lang} />
-    <SpeedInsights />
 
     <style>
       body { display: flex; flex-direction: column; min-height: 100vh; }

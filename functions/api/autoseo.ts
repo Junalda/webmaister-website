@@ -1,6 +1,8 @@
-import type { APIRoute } from "astro";
+// Cloudflare Pages Function port of src/pages/api/autoseo.ts
+interface Ctx { request: Request; env: Record<string, string | undefined> }
+let ENV: Record<string, string | undefined> = {};
 import crypto from "node:crypto";
-import { site } from "@/data/site";
+import { site } from "../../src/data/site";
 
 // Webhook for AutoSEO (https://getautoseo.com).
 //
@@ -10,14 +12,13 @@ import { site } from "@/data/site";
 // article `id` (aseo-<id>.md), so re-deliveries and `article.updated` events
 // upsert the same post instead of creating duplicates. A commit triggers a
 // Vercel redeploy that publishes the change.
-export const prerender = false;
 
-const env = (k: string): string | undefined => import.meta.env[k] ?? process.env[k];
+const env = (k: string): string | undefined => ENV[k];
 
 // The webhook token also doubles as the HMAC secret. It is read only from the
 // environment (no secret committed to source). Set AUTOSEO_WEBHOOK_TOKEN in
 // Vercel to the value configured in AutoSEO.
-const WEBHOOK_TOKEN = env("AUTOSEO_WEBHOOK_TOKEN");
+const getWebhookToken = () => env("AUTOSEO_WEBHOOK_TOKEN");
 
 const json = (data: unknown, status = 200) =>
   new Response(JSON.stringify(data), { status, headers: { "Content-Type": "application/json" } });
@@ -132,7 +133,7 @@ const baseInfo = () => ({
   rev: "diag-v5",
   methods: ["GET", "POST", "PUT", "PATCH", "OPTIONS"],
   config: {
-    autoseoToken: Boolean(WEBHOOK_TOKEN),
+    autoseoToken: Boolean(getWebhookToken()),
     githubToken: Boolean(env("GITHUB_TOKEN")),
     repo: env("GITHUB_REPO") ?? "junalda/webmaister-website",
     branch: env("GITHUB_BRANCH") ?? "main",
@@ -195,7 +196,7 @@ const preflight = () =>
 
 const handleWebhook = async (request: Request): Promise<Response> => {
   // The token must be configured server-side.
-  if (!WEBHOOK_TOKEN) {
+  if (!getWebhookToken()) {
     console.error("AUTOSEO_WEBHOOK_TOKEN is not set");
     return json({ error: "Webhook not configured" }, 500);
   }
@@ -205,14 +206,14 @@ const handleWebhook = async (request: Request): Promise<Response> => {
 
   // 1. Bearer token (required).
   const bearer = (request.headers.get("authorization") ?? "").replace(/^Bearer\s+/i, "");
-  if (!bearer || !safeEqual(bearer, WEBHOOK_TOKEN)) {
+  if (!bearer || !safeEqual(bearer, getWebhookToken())) {
     return json({ error: "Unauthorized" }, 401);
   }
 
   // 2. HMAC signature (optional; verified when present).
   const sig = request.headers.get("x-autoseo-signature");
   if (sig) {
-    const expected = crypto.createHmac("sha256", WEBHOOK_TOKEN).update(raw, "utf8").digest("hex");
+    const expected = crypto.createHmac("sha256", getWebhookToken()).update(raw, "utf8").digest("hex");
     const given = sig.trim().replace(/^sha256=/i, "");
     if (!safeEqual(expected, given)) return json({ error: "Invalid signature" }, 401);
   }
@@ -329,7 +330,7 @@ const handleWebhook = async (request: Request): Promise<Response> => {
 
 // Explicit handler for every HTTP method AutoSEO might use, plus an ALL
 // fallback, so the endpoint can never return 405 regardless of adapter quirks.
-export const GET: APIRoute = async ({ request }) => {
+export const _GET = async ({ request }) => {
   const url = new URL(request.url);
   const info: Record<string, unknown> = baseInfo();
   if (url.searchParams.get("check") === "github") {
@@ -337,7 +338,7 @@ export const GET: APIRoute = async ({ request }) => {
       (request.headers.get("authorization") ?? "").replace(/^Bearer\s+/i, "") ||
       url.searchParams.get("token") ||
       "";
-    if (!WEBHOOK_TOKEN || provided !== WEBHOOK_TOKEN) {
+    if (!getWebhookToken() || provided !== getWebhookToken()) {
       info.github = { ok: false, reason: "unauthorized, append &token=YOUR_AUTOSEO_TOKEN" };
     } else {
       info.github = await checkGithub();
@@ -345,14 +346,27 @@ export const GET: APIRoute = async ({ request }) => {
   }
   return json(info);
 };
-export const HEAD: APIRoute = () => health();
-export const OPTIONS: APIRoute = () => preflight();
-export const POST: APIRoute = ({ request }) => handleWebhook(request);
-export const PUT: APIRoute = ({ request }) => handleWebhook(request);
-export const PATCH: APIRoute = ({ request }) => handleWebhook(request);
-export const ALL: APIRoute = async ({ request }) => {
+export const _HEAD = () => health();
+export const _OPTIONS = () => preflight();
+export const _POST = ({ request }) => handleWebhook(request);
+export const _PUT = ({ request }) => handleWebhook(request);
+export const _PATCH = ({ request }) => handleWebhook(request);
+export const _ALL = async ({ request }) => {
   const method = request.method.toUpperCase();
   if (method === "OPTIONS") return preflight();
   if (method === "POST" || method === "PUT" || method === "PATCH") return handleWebhook(request);
   return health();
+};
+
+export const onRequest = async (ctx: Ctx) => {
+  ENV = ctx.env ?? {};
+  const request = ctx.request;
+  const method = request.method.toUpperCase();
+  if (method === "OPTIONS") return _OPTIONS();
+  if (method === "POST") return _POST({ request });
+  if (method === "PUT") return _PUT({ request });
+  if (method === "PATCH") return _PATCH({ request });
+  if (method === "HEAD") return _HEAD();
+  if (method === "GET") return _GET({ request });
+  return _ALL({ request });
 };
